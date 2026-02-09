@@ -13,7 +13,7 @@ const Curated: React.FC = () => {
                 <span className="text-xs font-bold tracking-[0.2em] text-stone-400 mb-6 block">
                     03 — {TEXT_CONTENT.curated.title}
                 </span>
-                <p className="text-3xl md:text-4xl font-serif text-stone-800 leading-snug">
+                <p className="text-3xl md:text-4xl font-serif text-stone-800 leading-snug whitespace-pre-line">
                     {TEXT_CONTENT.curated.intro}
                 </p>
             </div>

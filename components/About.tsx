@@ -24,7 +24,7 @@ const About: React.FC = () => {
                     {TEXT_CONTENT.story.section1.heading}
                 </h2>
                 <div className="w-24 h-[1px] bg-stone-900"></div>
-                <p className="text-xl md:text-2xl font-light text-stone-600 max-w-2xl leading-relaxed">
+                <p className="text-xl md:text-2xl font-light text-stone-600 max-w-2xl leading-relaxed whitespace-pre-line">
                     {TEXT_CONTENT.story.section1.text}
                 </p>
             </div>
@@ -43,9 +43,9 @@ const About: React.FC = () => {
 
             {/* Slide 3: New Economy */}
             <div className="w-[90vw] md:w-[60vw] flex flex-col justify-center bg-stone-900 text-stone-100 p-12 md:p-24 relative">
-                <div className="absolute top-0 right-0 p-12 opacity-20 text-9xl font-serif italic">AC.</div>
+                
                 <h3 className="text-4xl md:text-6xl font-serif mb-8">{TEXT_CONTENT.story.section2.heading}</h3>
-                <p className="text-lg md:text-xl font-light text-stone-400 leading-relaxed">
+                <p className="text-lg md:text-xl font-light text-stone-400 leading-relaxed whitespace-pre-line">
                     {TEXT_CONTENT.story.section2.text}
                 </p>
             </div>

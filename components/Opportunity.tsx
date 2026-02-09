@@ -34,7 +34,7 @@ const Opportunity: React.FC = () => {
                     {TEXT_CONTENT.opportunity.title}
                 </h2>
                 
-                <p className="text-xl text-stone-500 font-light mb-16 leading-relaxed">
+                <p className="text-xl text-stone-500 font-light mb-16 leading-relaxed whitespace-pre-line">
                     {TEXT_CONTENT.opportunity.description}
                 </p>
 

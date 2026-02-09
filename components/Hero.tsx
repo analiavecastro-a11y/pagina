@@ -66,7 +66,7 @@ const Hero: React.FC = () => {
         style={{ opacity }}
         className="absolute bottom-12 right-12 z-20 hidden md:flex items-center gap-4 text-white/50"
       >
-        <span className="text-xs uppercase tracking-widest">Scroll</span>
+        <span className="text-xs uppercase tracking-widest">Descubri mas</span>
         <ArrowDown className="animate-bounce" size={16} />
       </motion.div>
     </div>

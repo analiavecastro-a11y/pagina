@@ -7,10 +7,10 @@ const Navbar: React.FC = () => {
   const [isMobileOpen, setIsMobileOpen] = useState(false);
 
   const links = [
-    { label: 'Historia', href: '#story' },
-    { label: 'Negocio', href: '#opportunity' },
-    { label: 'Curaduría', href: '#curated' },
-    { label: 'Contacto', href: '#contact' },
+    { label: 'Mi Camino', href: '#story' },
+    { label: 'Equipo en Expansión', href: '#opportunity' },
+    { label: 'Elegidos', href: '#curated' },
+    { label: 'Conectemos', href: '#contact' },
   ];
 
   return (
