@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { IMAGES } from '../constants';
 
 const Navbar: React.FC = () => {
   const [isMobileOpen, setIsMobileOpen] = useState(false);
@@ -16,8 +17,8 @@ const Navbar: React.FC = () => {
     <>
     <nav className="fixed top-0 left-0 right-0 z-50 py-8 px-6 md:px-12 mix-blend-difference text-white">
       <div className="flex justify-between items-center max-w-[1800px] mx-auto">
-        <a href="#" className="text-2xl font-serif font-bold tracking-tighter">
-            AC.
+        <a href="#" className="block">
+            <img src={IMAGES.logo} alt="Diamonds Global Team" className="h-10 md:h-12 w-auto brightness-0 invert" />
         </a>
 
         {/* Desktop Menu */}

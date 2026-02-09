@@ -2,9 +2,9 @@ import React from 'react';
 import { Leaf, Droplets, Sparkles, Music, BookOpen, Video, ArrowRight, Star, Heart } from 'lucide-react';
 
 export const IMAGES = {
-  logo: "https://i.imgur.com/exampleLogo.png", 
+  logo: "/images/logo.png", 
   heroBg: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=2000&auto=format&fit=crop", 
-  story: "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?q=80&w=2070&auto=format&fit=crop", 
+  story: "/images/analia-castro.png", 
   philosophy: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=2070&auto=format&fit=crop",
   opportunity: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=2064&auto=format&fit=crop", 
   textureSand: "https://images.unsplash.com/photo-1596436536069-425cb511132b?q=80&w=2070&auto=format&fit=crop", 
